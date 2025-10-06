@@ -10,7 +10,7 @@ class ProductIcon extends StatelessWidget {
   // final String text;
   final ValueChanged<Category> onSelected;
   final Category model;
-  ProductIcon({required Key key, required this.model, required this.onSelected}) : super(key: key);
+  ProductIcon({Key? key, required this.model, required this.onSelected}) : super(key: key);
 
   Widget build(BuildContext context) {
     // ignore: unnecessary_null_comparison
