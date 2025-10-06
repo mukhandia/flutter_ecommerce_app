@@ -25,16 +25,17 @@ class MyApp extends StatelessWidget {
         // Use a conditional check with the null-aware access operator (?.) here
         if (settings.name?.contains('detail') ?? false) {
           return CustomRoute<bool>(
-            
             builder: (BuildContext context) => ProductDetailPage(),
+            settings: settings,
           );
         } else {
           return CustomRoute<bool>(
             builder: (BuildContext context) => MainPage(title: ''),
+            settings: settings,
           );
         }
       },
-      initialRoute: "MainPage",
+      initialRoute: '/',
     );
   }
 }
